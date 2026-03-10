@@ -1,0 +1,5 @@
+{
+  "name": "ZeroCode News",
+  "description": "Un agrégateur de news moderne alimenté par Google Sheets",
+  "requestFramePermissions": []
+}
